@@ -1,0 +1,13 @@
+@import './fonts.css';
+@import './reset.css';
+
+body {
+  font-family: 'IBMPlexSans', 'Open Sans', Inter, sans-serif;
+  height: 100%;
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
